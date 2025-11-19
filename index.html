@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Bootstrap Moderno</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #fff8e7;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(90deg, #ff8800, #ff69b4, #fff200);
+        }
+
+        .navbar-brand, .nav-link {
+            color: white !important;
+            font-weight: bold;
+        }
+
+        .carousel-item img {
+            width: 100%;
+            height: 800px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .tema-card {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            background: white;
+        }
+
+        .tema-card img {
+            height: 180px;
+            object-fit: cover;
+        }
+
+        footer {
+            background: linear-gradient(90deg, #ff69b4, #ff8800, #fff200);
+            color: white;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+
+        .btn-custom {
+            background: #ff69b4;
+            color: white;
+            border-radius: 20px;
+            padding: 10px 20px;
+            font-weight: bold;
+        }
+
+        .btn-custom:hover {
+            background: #ff8800;
+            color: white;
+        }
+
+    </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <nav class="navbar navbar-expand-lg navbar-dark container">
+        <a class="navbar-brand" href="#">AFESU MORRO VELHO</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#carrossel">Carrossel</a></li>
+                <li class="nav-item"><a class="nav-link" href="#temas">Temas</a></li>
+                <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+<!-- CARROSSEL -->
+<section id="carrossel" class="container mt-4">
+    <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="imagem/Imagem-02.png" alt="Imagem 1">
+            </div>
+            <div class="carousel-item">
+                <img src="imagem/maxresdefault.jpg" alt="Imagem 2">
+            </div>
+            <div class="carousel-item">
+                <img src="imagem/afesu_morrovelho_005-1.png" alt="Imagem 3">
+            </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+</section>
+
+<!-- TEMAS -->
+<section id="temas" class="container mt-5">
+    <h2 class="text-center mb-4" style="color:#ff8800;">Projeto morro velho</h2>
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="tema-card">
+                <img src="imagem/logo-afesu-desktop-2.webp" alt="Tema 1">
+                <div class="p-3">
+                    <h5>Tema 1</h5>
+                    <p>O que a AFESU promove
+
+
+✔ Educação de qualidade para crianças, adolescentes e jovens
+✔ Oficinas e cursos profissionalizantes
+✔ Acompanhamento pedagógico e socioeducativo
+✔ Projetos culturais, esportivos e de tecnologia
+✔ Formação para o protagonismo feminino
+✔ Parcerias com empresas, escolas e organizações sociais</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="tema-card">
+                <img src="imagem/Folheto-antigo-02.jpg" alt="Tema 2">
+                <div class="p-3">
+                    <h5>Tema 2</h5>
+                    <p>A AFESU Morro Velho é uma instituição sem fins lucrativos dedicada a promover o desenvolvimento social por meio da educação, capacitação e fortalecimento comunitário. Atua há décadas oferecendo oportunidades para meninas, jovens e mulheres em situação de vulnerabilidade, criando caminhos para autonomia, cidadania e inclusão no mercado de trabalho.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="tema-card">
+                <img src="imagem/unnamed (15).png" alt="Tema 3">
+                <div class="p-3">
+                    <h5>Tema 3</h5>
+                    <p>Com projetos inovadores, a AFESU investe em formação humana, qualificação técnica, apoio acadêmico, cultura e tecnologia. Seu trabalho é reconhecido por transformar vidas, fortalecer famílias e impactar positivamente toda a comunidade.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre" class="container mt-5">
+    <h2 class="text-center mb-3" style="color:#ff69b4;">Quem Somos</h2>
+    <p class="text-center">A AFESU Morro Velho é uma instituição dedicada à transformação social através da educação. Atuamos no Morro Velho com programas educativos, capacitação profissional, apoio a estudantes e projetos comunitários que promovem inclusão e desenvolvimento sustentável.</p>
+</section>
+
+<!-- CONTATO -->
+<section id="contato" class="container mt-5 text-center">
+    <h2 style="color:#ff69b4;">Contato</h2>
+    <p>Telefone: <a href="tel:+5511936541287">Clique para ligar</a></p>
+    <p>Email: Afesumorrovelho@gmail.com</p>
+    <button class="btn-custom">Enviar Mensagem</button>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center">
+    <p>© 2025 - AFESU MORRO VELHO | CNPJ: 12.345.678/0001-95</p>
+    <p>Redes sociais:
+        <a href="#" style="color:white;">Instagram</a> •
+        <a href="#" style="color:white;">Facebook</a> •
+        <a href="#" style="color:white;">YouTube</a>
+    </p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
